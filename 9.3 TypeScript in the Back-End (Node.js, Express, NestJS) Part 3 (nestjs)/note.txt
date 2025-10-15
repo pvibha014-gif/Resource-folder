@@ -1,0 +1,6 @@
+nest js core concepts
+1. modules - organise code (packages)
+2. controllers -   handles requests
+3. providers - contain logic & resuseable
+4. dependency injection - services injected into controllers 
+5. decorators - @Controller() @Get() @Injectable() - metadata 

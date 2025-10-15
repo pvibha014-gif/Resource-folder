@@ -1,0 +1,7 @@
+module.exports = {
+    "semi": true, // ;
+    "singleQuote": true, // "like this" 'like thsi when true'
+     " tabwidth": 2,
+     "trailingComma" : "es5" // arr = [1,2,3]
+  }
+  

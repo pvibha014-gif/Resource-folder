@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  build: 
+    runs-on: ubuntu-latest
+
+    steps:
+    -uses: actions/checkout@v3
+
+    -name: Set up Node
+    uses: actions/setup-node@v3
+    with:
+     node-version: 18
+    
+    -name: Install dependencies
+    run:  npm ci
+
+    -name: Lint the code
+    run: npm run lint
+
+    -name: Check code formatting
+    run: npm run formatting
+
+    -name: Type check with Typescript
+    run: tsc --noEmit
+
+    -name: Run tests
+    run: npm test

@@ -1,0 +1,5 @@
+// step to do 
+1. make an account on mongodb atlas
+2. download mongodb compass
+3. set up a database on mongodb atlas- username and a password
+4. try to generate a string on mongodb atlas and save it
